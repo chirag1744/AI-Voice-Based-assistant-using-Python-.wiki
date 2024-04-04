@@ -1,2 +1,1 @@
-Welcome to the AI-Voice-Based-assistant-using-Python- wiki!
-sdfghjkxcvbnmcvbnjhgfdsxcvghjk
+Welcome to the home page.
